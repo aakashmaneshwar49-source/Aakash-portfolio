@@ -31,7 +31,7 @@ Aakash-portfolio/
 3. Open index.html in your web browser.
 
 ## Deployment
-AWS S3 and CloudFront deployment is planned as the next step.
+Successfully deployed on AWS S3 and delivered through Amazon CloudFront with HTTPS.
 
 ## Internship
 MainCrafts Technology – Cloud Computing & DevOps Task 1
